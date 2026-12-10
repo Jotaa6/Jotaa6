@@ -1,6 +1,6 @@
 # About Me
 
-I'm a Computer Engineering student at the Costa Rica Institute of Technology, passionate about computer science, programming, and technology.
+I'm a Computer Science student at the Costa Rica Institute of Technology, passionate about computer science, programming, and technology.
 
 I enjoy learning new technologies, solving problems, and continuously improving my skills as a developer.
 
