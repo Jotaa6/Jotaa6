@@ -1,16 +1,22 @@
-## Hi there 👋
+# About Me
 
-<!--
-**Jotaa6/Jotaa6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at the Costa Rica Institute of Technology, passionate about computer science, programming, and technology.
 
-Here are some ideas to get you started:
+I enjoy learning new technologies, solving problems, and continuously improving my skills as a developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm also a huge Star Wars enthusiast.
+
+# Technologies & Skills
+
+```python
+stack = {
+    "languages": ["Python", "C++", "Java", "JavaScript"],
+    "web": ["HTML", "CSS", "JavaScript"],
+    "databases": ["SQL", "MySQL"]
+}
+```
+# Github Stats 
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Jotaa6&theme=blueberry-duo)](https://git.io/streak-stats)
+
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=4&theme=algolia)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=4&theme=algolia)
