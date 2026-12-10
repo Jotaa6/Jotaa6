@@ -19,4 +19,4 @@ stack = {
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Jotaa6&theme=blueberry-duo)](https://git.io/streak-stats)
 
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=4&theme=algolia)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=4&theme=algolia)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Jotaa6&layout=compact&langs_count=4&theme=algolia)](https://github-stats-extended.vercel.app/api/top-langs?username=Jotaa6&layout=compact&langs_count=4&theme=algolia)
